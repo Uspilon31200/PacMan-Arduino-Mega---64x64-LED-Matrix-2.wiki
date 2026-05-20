@@ -51,20 +51,6 @@ Ce projet reproduit fidèlement le comportement du Pac-Man original : déplaceme
 
     Timers & interruptions pour un rendu fluide
 
-🧩 Architecture du projet
-
-    game_logic/ — gestion des déplacements, collisions, états du jeu
-
-    ghost_ai/ — comportement des fantômes
-
-    display/ — rendu graphique sur la matrice LED
-
-    score_display/ — affichage du score sur la seconde matrice
-
-    serial_comm/ — protocole TX/RX entre les deux Arduino
-
-    sprites/ — Pac-Man, fantômes, gommes, labyrinthe
-
 🚀 Points techniques intéressants
 
     Optimisation du double-buffering pour éviter le scintillement
@@ -77,9 +63,6 @@ Ce projet reproduit fidèlement le comportement du Pac-Man original : déplaceme
 
     Implémentation d’une IA multi‑comportements pour les fantômes
 
-📸 Captures d’écran / Démo
-
-(À ajouter : photos des matrices, vidéos du gameplay)
 📦 Installation
 
     Installer les bibliothèques HUB75 compatibles
